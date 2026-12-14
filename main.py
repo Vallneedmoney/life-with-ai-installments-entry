@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One line about life with AI assistants."""
+"""One line about life with AI assistants — waking up in installments."""
 import os
 
 LINE = "At 6:03 a.m. Siri heard '10 more minutes' and set 10 alarms a minute apart; I now wake up in installments."
